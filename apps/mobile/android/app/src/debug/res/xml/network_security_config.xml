@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Debug builds only. Android 9+ blocks cleartext HTTP by default, which would
+  silently break every call to a developer machine on the LAN.
+
+  This file lives in the `debug` source set on purpose: release builds never
+  see it, so the shipped app remains HTTPS-only. Add your own machine's Wi-Fi
+  address here if it differs.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">192.168.0.103</domain>
+        <domain includeSubdomains="false">localhost</domain>
+        <!-- The host machine, as seen from the Android emulator. -->
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
+</network-security-config>

@@ -1,0 +1,54 @@
+node_modules/
+dist/
+build/
+*.log
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Capacitor native projects are tracked: they carry hand-edited camera and
+# location permissions that `cap add` would not regenerate. Ignore only the
+# build output inside them.
+apps/mobile/android/app/build/
+apps/mobile/android/.gradle/
+apps/mobile/android/local.properties
+apps/mobile/ios/App/Pods/
+apps/mobile/ios/App/build/
+apps/mobile/ios/App/App/public/
+apps/mobile/android/app/src/main/assets/public/
+
+# Large geodata, datasets, model weights and generated test fixtures
+data/raw/
+data/processed/
+services/ml/data/
+services/ml/runs/
+services/ml/*.pt
+*.shp
+*.shx
+*.dbf
+*.gpkg
+*.tif
+*.pt
+*.onnx
+*.tflite
+!data/**/.gitkeep
+
+# Ad-hoc device screenshots and built APKs
+gorto-screen.png
+gorto-debug.apk
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

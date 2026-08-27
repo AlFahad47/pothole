@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: gorto-ingest
+Version: 0.1.0
+Summary: Load Bangladesh road, boundary and procurement data into Gorto
+Requires-Python: >=3.11
+Requires-Dist: pyshp>=2.3
+Requires-Dist: shapely>=2.0
+Requires-Dist: psycopg[binary]>=3.2
+Requires-Dist: httpx>=0.28
+Requires-Dist: selectolax>=0.3.27
+Requires-Dist: python-dateutil>=2.9
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3; extra == "dev"
+Requires-Dist: ruff>=0.9; extra == "dev"

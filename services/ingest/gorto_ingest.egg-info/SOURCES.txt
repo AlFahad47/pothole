@@ -1,0 +1,12 @@
+pyproject.toml
+gorto_ingest/__init__.py
+gorto_ingest/db.py
+gorto_ingest/egp_contracts.py
+gorto_ingest/load_roads.py
+gorto_ingest/road_classes.py
+gorto_ingest.egg-info/PKG-INFO
+gorto_ingest.egg-info/SOURCES.txt
+gorto_ingest.egg-info/dependency_links.txt
+gorto_ingest.egg-info/requires.txt
+gorto_ingest.egg-info/top_level.txt
+tests/test_egp_parsing.py

@@ -1,0 +1,17 @@
+pyyaml>=6.0
+
+[dev]
+pytest>=8.3
+ruff>=0.9
+
+[export]
+tensorflow>=2.18
+tensorflowjs>=4.22
+onnx>=1.17
+onnx2tf>=1.26
+onnxruntime>=1.20
+onnx-graphsurgeon
+sng4onnx
+
+[train]
+ultralytics>=8.3.0

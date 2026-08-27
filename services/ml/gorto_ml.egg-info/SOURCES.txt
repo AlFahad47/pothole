@@ -1,0 +1,10 @@
+pyproject.toml
+gorto_ml/__init__.py
+gorto_ml/classes.py
+gorto_ml/voc_to_yolo.py
+gorto_ml.egg-info/PKG-INFO
+gorto_ml.egg-info/SOURCES.txt
+gorto_ml.egg-info/dependency_links.txt
+gorto_ml.egg-info/requires.txt
+gorto_ml.egg-info/top_level.txt
+tests/test_voc_to_yolo.py

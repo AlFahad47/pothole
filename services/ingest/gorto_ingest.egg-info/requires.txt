@@ -1,0 +1,10 @@
+pyshp>=2.3
+shapely>=2.0
+psycopg[binary]>=3.2
+httpx>=0.28
+selectolax>=0.3.27
+python-dateutil>=2.9
+
+[dev]
+pytest>=8.3
+ruff>=0.9

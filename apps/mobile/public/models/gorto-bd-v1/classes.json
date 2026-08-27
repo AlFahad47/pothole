@@ -1,0 +1,8 @@
+{
+  "classes": [
+    "pothole",
+    "crack",
+    "alligator_crack"
+  ],
+  "inputSize": 320
+}

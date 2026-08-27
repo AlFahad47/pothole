@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Gorto</string>
+    <string name="title_activity_main">Gorto</string>
+    <string name="package_name">bd.gorto.app</string>
+    <string name="custom_url_scheme">bd.gorto.app</string>
+</resources>

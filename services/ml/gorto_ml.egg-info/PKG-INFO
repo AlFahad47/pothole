@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: gorto-ml
+Version: 0.1.0
+Summary: Train and export the Gorto pothole detector
+Requires-Python: >=3.11
+Requires-Dist: pyyaml>=6.0
+Provides-Extra: train
+Requires-Dist: ultralytics>=8.3.0; extra == "train"
+Provides-Extra: export
+Requires-Dist: tensorflow>=2.18; extra == "export"
+Requires-Dist: tensorflowjs>=4.22; extra == "export"
+Requires-Dist: onnx>=1.17; extra == "export"
+Requires-Dist: onnx2tf>=1.26; extra == "export"
+Requires-Dist: onnxruntime>=1.20; extra == "export"
+Requires-Dist: onnx-graphsurgeon; extra == "export"
+Requires-Dist: sng4onnx; extra == "export"
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3; extra == "dev"
+Requires-Dist: ruff>=0.9; extra == "dev"

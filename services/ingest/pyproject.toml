@@ -1,0 +1,26 @@
+[project]
+name = "gorto-ingest"
+version = "0.1.0"
+description = "Load Bangladesh road, boundary and procurement data into Gorto"
+requires-python = ">=3.11"
+dependencies = [
+  "pyshp>=2.3",
+  "shapely>=2.0",
+  "psycopg[binary]>=3.2",
+  "httpx>=0.28",
+  "selectolax>=0.3.27",
+  "python-dateutil>=2.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "ruff>=0.9"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["gorto_ingest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

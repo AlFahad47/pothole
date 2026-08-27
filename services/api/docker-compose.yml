@@ -1,0 +1,23 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: gorto
+      POSTGRES_PASSWORD: gorto
+      POSTGRES_DB: gorto
+    ports:
+      # 5442 on the host: a locally installed PostgreSQL commonly owns 5432,
+      # and silently connecting to the wrong server is a nasty class of bug.
+      - "5442:5432"
+    volumes:
+      - gorto-db:/var/lib/postgresql/data
+      # Applied once, on first start of an empty volume.
+      - ./sql/001_init.sql:/docker-entrypoint-initdb.d/001_init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gorto -d gorto"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  gorto-db:
